@@ -1,0 +1,8 @@
+- Remove Less & replace with either CSS or SCSS to make it more align with native react
+- Remove dependency on Craco toolchain
+- Convert to Webpack
+- Reduce compile-time
+- Improve documentation
+- Additional themes
+- Menu Support
+- Convert current Core features into plugins for minimalism
